@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:13:36.766Z",
+  "updated_at": "2026-12-09T01:22:13.814Z",
   "languages": [
     {
       "code": "en",
@@ -20,12 +20,58 @@
   ],
   "stories": [
     {
+      "id": "iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyad-3c720250",
+      "region": "Middle East",
+      "topic": "Security",
+      "urgency": "Breaking",
+      "headline": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+      "published_at": "2026-12-09T00:00:00.000Z",
+      "image": "",
+      "image_alt": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+      "translations": {
+        "en": "PULSE is tracking this security update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Sicherheits-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de seguridad de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité securite de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss"
+        }
+      ],
+      "impact": 86
+    },
+    {
+      "id": "chatgpt-exchanged-nearly-29-000-messages-with-shooter-before-deadly-ca-06538374",
+      "region": "Americas",
+      "topic": "Security",
+      "urgency": "Breaking",
+      "headline": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+      "published_at": "2026-12-09T00:37:21.000Z",
+      "image": "https://i.guim.co.uk/img/media/12ca461b8eaa07b337e65a8434a1c7f88b459982/293_0_2083_1667/master/2083.jpg?width=140&quality=85&auto=format&fit=max&s=7a5f55ac8e5179d68a4be05833965a1c",
+      "image_alt": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+      "translations": {
+        "en": "PULSE is tracking this security update from The Guardian. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Sicherheits-Update von The Guardian. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de seguridad de The Guardian. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité securite de The Guardian. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting"
+        }
+      ],
+      "impact": 85
+    },
+    {
       "id": "far-right-takes-power-in-german-state-for-first-time-since-world-war-t-89ba919a",
       "region": "World",
       "topic": "Security",
       "urgency": "Breaking",
       "headline": "Far right takes power in German state for first time since World War Two",
-      "published_at": "2026-12-08T15:00:06.000Z",
+      "published_at": "2026-12-08T16:56:50.000Z",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
       "image_alt": "Far right takes power in German state for first time since World War Two",
       "translations": {
@@ -40,38 +86,268 @@
           "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "impact": 90
+      "impact": 82
     },
     {
-      "id": "un-security-council-demands-end-to-attacks-on-hospitals-in-war-be3cc0ce",
-      "region": "World",
+      "id": "plateau-attack-victims-say-security-forces-didn-t-help-f5a70e60",
+      "region": "Europe",
       "topic": "Security",
       "urgency": "Breaking",
-      "headline": "UN Security Council demands end to attacks on hospitals in war",
-      "published_at": "2026-12-08T15:00:12.000Z",
-      "image": "",
-      "image_alt": "UN Security Council demands end to attacks on hospitals in war",
+      "headline": "Plateau attack victims say security forces didn't help",
+      "published_at": "2026-12-08T22:28:15.000Z",
+      "image": "https://s.france24.com/media/display/473d4e40-f356-11f1-b29f-39135063a4e7/w:1024/p:16x9/capture-5e0c51a0.jpg",
+      "image_alt": "Plateau attack victims say security forces didn't help",
       "translations": {
-        "en": "PULSE is tracking this security update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Sicherheits-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de seguridad de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité securite de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+        "en": "PULSE is tracking this security update from France 24. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Sicherheits-Update von France 24. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de seguridad de France 24. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité securite de France 24. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help"
+        }
+      ],
+      "impact": 81
+    },
+    {
+      "id": "afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-inten-8fe8d8c5",
+      "region": "Asia-Pacific",
+      "topic": "Security",
+      "urgency": "Live",
+      "headline": "Afghanistan launches retaliatory strikes on Pakistan as conflict intensifies",
+      "published_at": "2026-12-09T00:33:27.000Z",
+      "image": "https://s.france24.com/media/display/62755fb6-f362-11f1-8346-39135063a4e7/w:1024/p:16x9/2026-12-08T103832Z-346502658-RC2M3PA57BAT-RTRMADP-3-AFGHANISTAN-PAKISTAN.jpg",
+      "image_alt": "Afghanistan launches retaliatory strikes on Pakistan as conflict intensifies",
+      "translations": {
+        "en": "PULSE is tracking this security update from France 24. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Sicherheits-Update von France 24. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de seguridad de France 24. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité securite de France 24. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies"
+        }
+      ],
+      "impact": 78
+    },
+    {
+      "id": "batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69-ed46febe",
+      "region": "World",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Batman and Sin City comic book writer Frank Miller dies at 69",
+      "published_at": "2026-12-09T00:54:28.000Z",
+      "image": "",
+      "image_alt": "Batman and Sin City comic book writer Frank Miller dies at 69",
+      "translations": {
+        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
       },
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/un-security-council-demands-end-to-attacks-on-hospitals-in-war?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss"
         }
       ],
-      "impact": 87
+      "impact": 77
+    },
+    {
+      "id": "nigeria-decentralises-police-in-bid-to-counter-armed-violence-e3b6b888",
+      "region": "Africa",
+      "topic": "Society",
+      "urgency": "Live",
+      "headline": "Nigeria decentralises police in bid to counter armed violence",
+      "published_at": "2026-12-09T00:51:56.000Z",
+      "image": "",
+      "image_alt": "Nigeria decentralises police in bid to counter armed violence",
+      "translations": {
+        "en": "PULSE is tracking this society update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Gesellschafts-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de sociedad de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité societe de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/nigeria-decentralises-police-in-bid-to-counter-armed-violence?traffic_source=rss"
+        }
+      ],
+      "impact": 77
+    },
+    {
+      "id": "ports-gold-and-power-inside-the-uae-s-expanding-role-in-africa-b70937ff",
+      "region": "Africa",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
+      "published_at": "2026-12-09T00:02:21.000Z",
+      "image": "",
+      "image_alt": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
+      "translations": {
+        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss"
+        }
+      ],
+      "impact": 76
+    },
+    {
+      "id": "slavia-prague-stun-bayern-munich-in-5-3-champions-league-win-in-german-7b21cd4b",
+      "region": "Europe",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Slavia Prague stun Bayern Munich in 5-3 Champions League win in Germany",
+      "published_at": "2026-12-08T23:57:03.000Z",
+      "image": "",
+      "image_alt": "Slavia Prague stun Bayern Munich in 5-3 Champions League win in Germany",
+      "translations": {
+        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/8/slavia-prague-stun-bayern-munich-in-5-3-champions-league-win-in-germany?traffic_source=rss"
+        }
+      ],
+      "impact": 76
+    },
+    {
+      "id": "what-happens-next-as-senate-fails-to-block-trump-s-us-saudi-nuclear-de-2cb6ca43",
+      "region": "Middle East",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?",
+      "published_at": "2026-12-08T23:49:34.000Z",
+      "image": "",
+      "image_alt": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?",
+      "translations": {
+        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss"
+        }
+      ],
+      "impact": 76
+    },
+    {
+      "id": "raphinha-hands-barcelona-2-1-champions-league-win-over-manchester-city-32836a5c",
+      "region": "World",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
+      "published_at": "2026-12-08T22:58:28.000Z",
+      "image": "",
+      "image_alt": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
+      "translations": {
+        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city?traffic_source=rss"
+        }
+      ],
+      "impact": 75
+    },
+    {
+      "id": "chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war-f4620c6b",
+      "region": "Europe",
+      "topic": "Security",
+      "urgency": "Breaking",
+      "headline": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
+      "published_at": "2026-12-08T16:20:00.000Z",
+      "image": "",
+      "image_alt": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
+      "translations": {
+        "en": "PULSE is tracking this security update from Deutsche Welle. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Sicherheits-Update von Deutsche Welle. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de seguridad de Deutsche Welle. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité securite de Deutsche Welle. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "url": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-top-1022-rdf"
+        }
+      ],
+      "impact": 75
+    },
+    {
+      "id": "national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-b-b34b62b6",
+      "region": "World",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
+      "published_at": "2026-12-08T22:38:48.000Z",
+      "image": "",
+      "image_alt": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
+      "translations": {
+        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss"
+        }
+      ],
+      "impact": 74
+    },
+    {
+      "id": "psg-tied-with-aston-villa-as-barca-beat-man-city-in-champions-league-bd70badd",
+      "region": "Europe",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "PSG tied with Aston Villa as Barca beat Man City in Champions League",
+      "published_at": "2026-12-09T01:11:26.000Z",
+      "image": "https://s.france24.com/media/display/1be22b9c-f367-11f1-908d-6f4f4903fd92/w:1024/p:16x9/PSG-6.jpeg",
+      "image_alt": "PSG tied with Aston Villa as Barca beat Man City in Champions League",
+      "translations": {
+        "en": "PULSE is tracking this world update from France 24. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von France 24. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de France 24. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de France 24. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/sport/20261209-psg-tied-with-aston-villa-as-barca-beat-man-city-in-champions-league"
+        }
+      ],
+      "impact": 73
     },
     {
       "id": "why-eisenkot-s-future-as-an-israeli-leader-could-depend-on-military-co-b36541b6",
       "region": "World",
       "topic": "Security",
-      "urgency": "Live",
+      "urgency": "Update",
       "headline": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
-      "published_at": "2026-12-08T14:12:05.000Z",
+      "published_at": "2026-12-08T20:59:21.000Z",
       "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-israel-haredim-1-lhvt/08int-israel-haredim-1-lhvt-mediumSquareAt3X.jpg",
       "image_alt": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
       "translations": {
@@ -86,352 +362,53 @@
           "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html"
         }
       ],
-      "impact": 82
+      "impact": 73
     },
     {
-      "id": "pakistan-attacks-afghan-site-after-terror-attack-on-mine-project-a4da7bce",
-      "region": "Asia-Pacific",
-      "topic": "Security",
-      "urgency": "Breaking",
-      "headline": "Pakistan attacks Afghan site after terror attack on mine project",
-      "published_at": "2026-12-08T12:49:00.000Z",
-      "image": "",
-      "image_alt": "Pakistan attacks Afghan site after terror attack on mine project",
-      "translations": {
-        "en": "PULSE is tracking this security update from Deutsche Welle. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Sicherheits-Update von Deutsche Welle. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de seguridad de Deutsche Welle. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité securite de Deutsche Welle. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "url": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-top-1022-rdf"
-        }
-      ],
-      "impact": 82
-    },
-    {
-      "id": "pentagon-prepares-to-pull-troops-from-europe-and-halt-ukraine-aid-if-u-57c54805",
+      "id": "eight-men-charged-in-france-over-child-sex-abuse-in-the-philippines-cc5ee077",
       "region": "Europe",
-      "topic": "Politics",
-      "urgency": "Live",
-      "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "published_at": "2026-12-08T12:18:11.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
-      "image_alt": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "translations": {
-        "en": "PULSE is tracking this politics update from BBC News. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Politik-Update von BBC News. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de politica de BBC News. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité politique de BBC News. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "impact": 82
-    },
-    {
-      "id": "ethiopian-athlete-frehiwot-gesese-found-killed-at-home-d6bd6403",
-      "region": "World",
-      "topic": "World",
-      "urgency": "Breaking",
-      "headline": "Ethiopian athlete Frehiwot Gesese found killed at home",
-      "published_at": "2026-12-08T11:15:45.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg",
-      "image_alt": "Ethiopian athlete Frehiwot Gesese found killed at home",
-      "translations": {
-        "en": "PULSE is tracking this world update from BBC News. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von BBC News. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de BBC News. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de BBC News. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "impact": 81
-    },
-    {
-      "id": "alexandria-ocasio-cortez-to-run-for-senate-in-2028-342aec99",
-      "region": "World",
       "topic": "World",
       "urgency": "Live",
-      "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "published_at": "2026-12-08T14:10:15.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffd3/live/be2fceb0-f30b-11f1-99b6-a35a62fa4264.jpg",
-      "image_alt": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "headline": "Eight men charged in France over child sex abuse in the Philippines",
+      "published_at": "2026-12-08T23:50:35.000Z",
+      "image": "https://img.lemde.fr/2026/02/18/3/0/7928/3964/644/322/60/0/5820719_upload-1-ka8i4gpwmin4-000-83k96yk.jpg",
+      "image_alt": "Eight men charged in France over child sex abuse in the Philippines",
       "translations": {
-        "en": "PULSE is tracking this world update from BBC News. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von BBC News. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de BBC News. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de BBC News. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "impact": 79
-    },
-    {
-      "id": "war-in-ukraine-russian-strikes-target-kyiv-s-essential-infrastructure-9417328d",
-      "region": "Europe",
-      "topic": "Security",
-      "urgency": "Breaking",
-      "headline": "War in Ukraine: Russian strikes target Kyiv's essential infrastructure",
-      "published_at": "2026-12-08T11:05:18.000Z",
-      "image": "https://img.lemde.fr/2026/12/07/0/0/4000/2000/644/322/60/0/f25b957_upload-1-70vkdxy4tori-sujet-eau-e-nergie-1.jpg",
-      "image_alt": "War in Ukraine: Russian strikes target Kyiv's essential infrastructure",
-      "translations": {
-        "en": "PULSE is tracking this security update from Le Monde. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Sicherheits-Update von Le Monde. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de seguridad de Le Monde. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité securite de Le Monde. Ouvrez la source originale pour le contexte complet."
+        "en": "PULSE is tracking this world update from Le Monde. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Le Monde. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Le Monde. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Le Monde. Ouvrez la source originale pour le contexte complet."
       },
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/08/war-in-ukraine-russian-strikes-target-kyiv-s-essential-infrastructure_6798475_4.html"
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/09/eight-men-charged-in-france-over-child-sex-abuse-in-the-philippines_6798806_4.html"
         }
       ],
-      "impact": 79
+      "impact": 72
     },
     {
-      "id": "live-updates-far-right-party-to-govern-part-of-germany-for-1st-time-si-e13d28bb",
+      "id": "live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives--16ea6485",
       "region": "Europe",
-      "topic": "World",
+      "topic": "Society",
       "urgency": "Live",
-      "headline": "Live Updates: Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
-      "published_at": "2026-12-08T15:04:03.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08germany-afd-life-header-sub-tpwj/08germany-afd-life-header-sub-tpwj-mediumSquareAt3X-v3.jpg",
-      "image_alt": "Live Updates: Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
+      "headline": "Live: Hezbollah supporters clash with police in Beirut over explosives case",
+      "published_at": "2026-12-08T23:41:50.000Z",
+      "image": "https://s.france24.com/media/display/232a78c2-f35e-11f1-81f9-6f4f4903fd92/w:1024/p:16x9/2026-12-08T202714Z-1425463416-RC2U3PAIRW0E-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH-PROTESTS.jpg",
+      "image_alt": "Live: Hezbollah supporters clash with police in Beirut over explosives case",
       "translations": {
-        "en": "PULSE is tracking this world update from The New York Times. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von The New York Times. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de The New York Times. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de The New York Times. Ouvrez la source originale pour le contexte complet."
+        "en": "PULSE is tracking this society update from France 24. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Gesellschafts-Update von France 24. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de sociedad de France 24. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité societe de France 24. Ouvrez la source originale pour le contexte complet."
       },
       "sources": [
         {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right"
+          "name": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case"
         }
       ],
-      "impact": 78
-    },
-    {
-      "id": "dramatic-rescue-of-giant-bison-trapped-in-polish-swamp-0a7071df",
-      "region": "World",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "Dramatic rescue of giant bison trapped in Polish swamp",
-      "published_at": "2026-12-08T14:51:44.000Z",
-      "image": "",
-      "image_alt": "Dramatic rescue of giant bison trapped in Polish swamp",
-      "translations": {
-        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/dramatic-rescue-of-giant-bison-trapped-in-polish-swamp?traffic_source=rss"
-        }
-      ],
-      "impact": 77
-    },
-    {
-      "id": "is-virtue-today-about-being-good-or-looking-good-3823ddc7",
-      "region": "World",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "Is virtue today about being good or looking good?",
-      "published_at": "2026-12-08T14:46:25.000Z",
-      "image": "",
-      "image_alt": "Is virtue today about being good or looking good?",
-      "translations": {
-        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/doha-debates/2026/12/8/is-virtue-today-about-being-good-or-looking-good?traffic_source=rss"
-        }
-      ],
-      "impact": 77
-    },
-    {
-      "id": "eisenkot-said-to-reach-coalition-deal-in-israel-with-key-ultra-orthodo-c5e5880e",
-      "region": "Middle East",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
-      "published_at": "2026-12-08T14:09:41.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-ISRAEL-POLITICS-ltgm/08int-ISRAEL-POLITICS-ltgm-mediumSquareAt3X.jpg",
-      "image_alt": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
-      "translations": {
-        "en": "PULSE is tracking this world update from The New York Times. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von The New York Times. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de The New York Times. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de The New York Times. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html"
-        }
-      ],
-      "impact": 77
-    },
-    {
-      "id": "jerusalem-daily-far-right-outrage-as-ultra-orthodox-move-to-join-gov-t-c1c0be39",
-      "region": "World",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "Jerusalem Daily: Far-right outrage as ultra-orthodox move to join gov’t",
-      "published_at": "2026-12-08T14:34:18.000Z",
-      "image": "",
-      "image_alt": "Jerusalem Daily: Far-right outrage as ultra-orthodox move to join gov’t",
-      "translations": {
-        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jerusalem-daily-far-right-outrage-as-ultra-orthodox-move-to-join-govt?traffic_source=rss"
-        }
-      ],
-      "impact": 76
-    },
-    {
-      "id": "iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy-286210a9",
-      "region": "Middle East",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "Iran reaffirms nuclear red lines amid calls for diplomacy",
-      "published_at": "2026-12-08T14:33:38.000Z",
-      "image": "",
-      "image_alt": "Iran reaffirms nuclear red lines amid calls for diplomacy",
-      "translations": {
-        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy?traffic_source=rss"
-        }
-      ],
-      "impact": 76
-    },
-    {
-      "id": "rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee-1bec1b52",
-      "region": "World",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "RSF raids in South Kordofan kill 14 civilians, force thousands to flee",
-      "published_at": "2026-12-08T14:11:31.000Z",
-      "image": "",
-      "image_alt": "RSF raids in South Kordofan kill 14 civilians, force thousands to flee",
-      "translations": {
-        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee?traffic_source=rss"
-        }
-      ],
-      "impact": 76
-    },
-    {
-      "id": "former-british-ambassador-smokes-shisha-at-the-strait-of-hormuz-bc01358b",
-      "region": "World",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "Former British ambassador smokes shisha at the Strait of Hormuz",
-      "published_at": "2026-12-08T14:09:07.000Z",
-      "image": "",
-      "image_alt": "Former British ambassador smokes shisha at the Strait of Hormuz",
-      "translations": {
-        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/former-british-ambassador-smokes-shisha-at-the-strait-of-hormuz?traffic_source=rss"
-        }
-      ],
-      "impact": 76
-    },
-    {
-      "id": "syrians-celebrate-anniversary-of-assad-s-toppling-c1d2b665",
-      "region": "World",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "Syrians celebrate anniversary of Assad’s toppling",
-      "published_at": "2026-12-08T14:07:50.000Z",
-      "image": "",
-      "image_alt": "Syrians celebrate anniversary of Assad’s toppling",
-      "translations": {
-        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/syrians-celebrate-anniversary-of-assads-toppling?traffic_source=rss"
-        }
-      ],
-      "impact": 76
-    },
-    {
-      "id": "two-deadly-train-attacks-two-different-responses-from-beijing-c8987919",
-      "region": "World",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "Two Deadly Train Attacks, Two Different Responses From Beijing",
-      "published_at": "2026-12-08T13:19:17.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-china-attack-react-01-vhpt/08int-china-attack-react-01-vhpt-mediumSquareAt3X-v2.jpg",
-      "image_alt": "Two Deadly Train Attacks, Two Different Responses From Beijing",
-      "translations": {
-        "en": "PULSE is tracking this world update from The New York Times. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von The New York Times. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de The New York Times. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de The New York Times. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html"
-        }
-      ],
-      "impact": 76
+      "impact": 72
     },
     {
       "id": "carney-s-liberals-lose-seat-over-climate-crisis-amid-canadian-byelecti-12a72cf7",
@@ -439,7 +416,7 @@
       "topic": "Climate",
       "urgency": "Breaking",
       "headline": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
-      "published_at": "2026-12-08T10:24:55.000Z",
+      "published_at": "2026-12-08T16:52:36.000Z",
       "image": "https://i.guim.co.uk/img/media/d071f1d83a867ff032473b6ae6c7813af4574a27/800_0_6115_4891/master/6115.jpg?width=140&quality=85&auto=format&fit=max&s=d5640a94636886a07481cb9741ec8764",
       "image_alt": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
       "translations": {
@@ -454,63 +431,86 @@
           "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections"
         }
       ],
-      "impact": 76
+      "impact": 72
     },
     {
-      "id": "germany-far-right-to-lead-a-state-for-the-first-time-since-the-nazis-1ccfb340",
+      "id": "london-museum-reopens-after-four-years-and-takes-a-journey-through-the-3a14ce82",
       "region": "Europe",
       "topic": "World",
       "urgency": "Live",
-      "headline": "Germany: Far right to lead a state for the first time since the Nazis",
-      "published_at": "2026-12-08T15:07:15.000Z",
-      "image": "https://s.france24.com/media/display/01c2fcb2-f319-11f1-af06-6f4f4903fd92/w:1024/p:16x9/AfD-thumbnail.jpg",
-      "image_alt": "Germany: Far right to lead a state for the first time since the Nazis",
+      "headline": "London Museum reopens after four years and takes a journey through the heart of the city's history",
+      "published_at": "2026-12-08T23:43:44.000Z",
+      "image": "https://img.lemde.fr/2026/11/24/1094/0/7093/3546/644/322/60/0/c8bcb0e_ftp-1-oj1nip7wpnqy-e8f4de88ee8b43a1a922655227f1179e-0-a2ac2a515aa543e4924ea4585faa08e6.jpg",
+      "image_alt": "London Museum reopens after four years and takes a journey through the heart of the city's history",
       "translations": {
-        "en": "PULSE is tracking this world update from France 24. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von France 24. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de France 24. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de France 24. Ouvrez la source originale pour le contexte complet."
+        "en": "PULSE is tracking this world update from Le Monde. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Le Monde. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Le Monde. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Le Monde. Ouvrez la source originale pour le contexte complet."
       },
       "sources": [
         {
-          "name": "France 24",
-          "url": "https://www.france24.com/en/video/20261208-germany-far-right-to-lead-a-state-for-the-first-time-since-the-nazis"
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/en/culture/article/2026/12/09/london-museum-reopens-after-four-years-and-takes-a-journey-through-the-heart-of-the-city-s-history_6798805_30.html"
         }
       ],
-      "impact": 74
+      "impact": 71
     },
     {
-      "id": "us-congresswoman-ocasio-cortez-announces-2028-campaign-for-senate-pass-fe3e5691",
+      "id": "far-right-figure-elected-as-head-of-a-german-state-a-first-for-the-cou-7df51ef8",
+      "region": "Europe",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Far-right figure elected as head of a German state, a first for the country since 1945",
+      "published_at": "2026-12-08T22:26:05.000Z",
+      "image": "https://img.lemde.fr/2026/12/08/236/0/6192/3096/644/322/60/0/1560834_ftp-1-37w3ryoqqqas-2026-12-08t141848z-1946960023-rc2q3paj7tps-rtrmadp-3-germany-politics-saxony-anhalt.JPG",
+      "image_alt": "Far-right figure elected as head of a German state, a first for the country since 1945",
+      "translations": {
+        "en": "PULSE is tracking this world update from Le Monde. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Le Monde. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Le Monde. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Le Monde. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/08/far-right-figure-elected-as-head-of-a-german-state-a-first-for-the-country-since-1945_6798782_4.html"
+        }
+      ],
+      "impact": 70
+    },
+    {
+      "id": "kenyan-high-court-voids-health-deal-with-u-s-f0dc0fb5",
       "region": "Americas",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "US congresswoman Ocasio-Cortez announces 2028 campaign for Senate, passing on a presidential run",
-      "published_at": "2026-12-08T15:06:07.000Z",
-      "image": "https://s.france24.com/media/display/d9e3b714-f312-11f1-9560-7347ce762d59/w:1024/p:16x9/2026-11-18T151221Z-1307651146-RC2DQOA6EGA5-RTRMADP-3-USA-CONGRESS-DEMOCRATS.jpg",
-      "image_alt": "US congresswoman Ocasio-Cortez announces 2028 campaign for Senate, passing on a presidential run",
+      "topic": "Health",
+      "urgency": "Update",
+      "headline": "Kenyan High Court Voids Health Deal With U.S.",
+      "published_at": "2026-12-08T22:09:15.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-kenya-health-1-qcth/08int-kenya-health-1-qcth-mediumSquareAt3X.jpg",
+      "image_alt": "Kenyan High Court Voids Health Deal With U.S.",
       "translations": {
-        "en": "PULSE is tracking this world update from France 24. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von France 24. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de France 24. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de France 24. Ouvrez la source originale pour le contexte complet."
+        "en": "PULSE is tracking this health update from The New York Times. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Gesundheits-Update von The New York Times. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de salud de The New York Times. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité sante de The New York Times. Ouvrez la source originale pour le contexte complet."
       },
       "sources": [
         {
-          "name": "France 24",
-          "url": "https://www.france24.com/en/americas/20261208-us-congresswoman-ocasio-cortez-announces-2028-campaign-for-senate-passing-on-a-presidential-run"
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html"
         }
       ],
-      "impact": 74
+      "impact": 70
     },
     {
-      "id": "what-barrow-apos-s-third-term-means-for-gambia-a1fc93fd",
+      "id": "senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar-8f20def7",
       "region": "Europe",
       "topic": "World",
-      "urgency": "Live",
-      "headline": "What Barrow&apos;s third term means for Gambia",
-      "published_at": "2026-12-08T15:00:00.000Z",
+      "urgency": "Breaking",
+      "headline": "Senegal: Is Russia intentionally forging a political crisis in Dakar?",
+      "published_at": "2026-12-08T16:18:00.000Z",
       "image": "",
-      "image_alt": "What Barrow&apos;s third term means for Gambia",
+      "image_alt": "Senegal: Is Russia intentionally forging a political crisis in Dakar?",
       "translations": {
         "en": "PULSE is tracking this world update from Deutsche Welle. Open the original source for the full reporting and context.",
         "de": "PULSE verfolgt dieses Welt-Update von Deutsche Welle. Die vollständige Berichterstattung steht bei der Originalquelle.",
@@ -520,56 +520,56 @@
       "sources": [
         {
           "name": "Deutsche Welle",
-          "url": "https://www.dw.com/en/what-barrow-s-third-term-means-for-gambia/a-80168897?maca=en-rss-en-top-1022-rdf"
+          "url": "https://www.dw.com/en/senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar/a-80168993?maca=en-rss-en-top-1022-rdf"
         }
       ],
-      "impact": 74
+      "impact": 70
     },
     {
-      "id": "afd-in-power-what-their-rule-will-mean-for-saxony-anhalt-a35a5048",
-      "region": "Europe",
+      "id": "alexandria-ocasio-cortez-to-run-for-senate-in-2028-342aec99",
+      "region": "World",
       "topic": "World",
-      "urgency": "Live",
-      "headline": "AfD in power: What their rule will mean for Saxony-Anhalt",
-      "published_at": "2026-12-08T14:48:00.000Z",
-      "image": "",
-      "image_alt": "AfD in power: What their rule will mean for Saxony-Anhalt",
+      "urgency": "Update",
+      "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "published_at": "2026-12-08T19:31:06.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a97e/live/860b8f00-f325-11f1-99b6-a35a62fa4264.jpg",
+      "image_alt": "Alexandria Ocasio-Cortez to run for Senate in 2028",
       "translations": {
-        "en": "PULSE is tracking this world update from Deutsche Welle. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Deutsche Welle. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Deutsche Welle. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Deutsche Welle. Ouvrez la source originale pour le contexte complet."
+        "en": "PULSE is tracking this world update from BBC News. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von BBC News. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de BBC News. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de BBC News. Ouvrez la source originale pour le contexte complet."
       },
       "sources": [
         {
-          "name": "Deutsche Welle",
-          "url": "https://www.dw.com/en/afd-in-power-what-their-rule-will-mean-for-saxony-anhalt/a-80164897?maca=en-rss-en-top-1022-rdf"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "impact": 74
+      "impact": 69
     },
     {
-      "id": "who-owns-what-humboldt-forum-explores-responsibility-issues-fc1f876f",
-      "region": "Europe",
+      "id": "batman-and-daredevil-comic-book-author-frank-miller-dies-at-69-8f4d98b4",
+      "region": "World",
       "topic": "World",
-      "urgency": "Live",
-      "headline": "Who owns what? Humboldt Forum explores responsibility issues",
-      "published_at": "2026-12-08T14:41:00.000Z",
-      "image": "",
-      "image_alt": "Who owns what? Humboldt Forum explores responsibility issues",
+      "urgency": "Update",
+      "headline": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "published_at": "2026-12-08T19:15:56.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b84e/live/eb52aa90-f32c-11f1-a094-5fdc692f3e33.jpg",
+      "image_alt": "Batman and Daredevil comic book author Frank Miller dies at 69",
       "translations": {
-        "en": "PULSE is tracking this world update from Deutsche Welle. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Deutsche Welle. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Deutsche Welle. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Deutsche Welle. Ouvrez la source originale pour le contexte complet."
+        "en": "PULSE is tracking this world update from BBC News. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von BBC News. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de BBC News. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de BBC News. Ouvrez la source originale pour le contexte complet."
       },
       "sources": [
         {
-          "name": "Deutsche Welle",
-          "url": "https://www.dw.com/en/who-owns-what-humboldt-forum-explores-responsibility-issues/a-80158150?maca=en-rss-en-top-1022-rdf"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "impact": 74
+      "impact": 69
     }
   ]
 }
