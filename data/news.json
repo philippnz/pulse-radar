@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:39:47.920Z",
+  "updated_at": "2026-12-19T22:43:45.095Z",
   "languages": [
     {
       "code": "en",
@@ -19,6 +19,29 @@
     }
   ],
   "stories": [
+    {
+      "id": "three-survivors-rescued-after-us-boat-strike-in-pacific-b5963100",
+      "region": "Americas",
+      "topic": "Security",
+      "urgency": "Breaking",
+      "headline": "Three survivors rescued after US boat strike in Pacific",
+      "published_at": "2026-12-19T21:10:29.000Z",
+      "image": "",
+      "image_alt": "Three survivors rescued after US boat strike in Pacific",
+      "translations": {
+        "en": "PULSE is tracking this security update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Sicherheits-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de seguridad de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité securite de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss"
+        }
+      ],
+      "impact": 86
+    },
     {
       "id": "france-besieged-by-protests-and-fiscal-crisis-gets-an-election-year-bu-f3bdfa28",
       "region": "Europe",
@@ -40,53 +63,30 @@
           "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html"
         }
       ],
-      "impact": 87
+      "impact": 84
     },
     {
-      "id": "top-democrat-outraged-by-us-plan-to-ship-6bn-in-arms-to-israel-bf895e4f",
-      "region": "Middle East",
+      "id": "police-fire-tear-gas-as-anti-government-protests-sweep-france-253e9fc2",
+      "region": "Europe",
       "topic": "Politics",
       "urgency": "Live",
-      "headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "published_at": "2026-12-19T19:12:38.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
-      "image_alt": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "translations": {
-        "en": "PULSE is tracking this politics update from BBC News. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Politik-Update von BBC News. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de politica de BBC News. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité politique de BBC News. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "impact": 85
-    },
-    {
-      "id": "gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike-a37bd512",
-      "region": "Middle East",
-      "topic": "Security",
-      "urgency": "Breaking",
-      "headline": "Gaza family mourns mother and daughter killed in Israeli strike",
-      "published_at": "2026-12-19T17:20:20.000Z",
+      "headline": "Police fire tear gas as anti-government protests sweep France",
+      "published_at": "2026-12-19T21:53:46.000Z",
       "image": "",
-      "image_alt": "Gaza family mourns mother and daughter killed in Israeli strike",
+      "image_alt": "Police fire tear gas as anti-government protests sweep France",
       "translations": {
-        "en": "PULSE is tracking this security update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Sicherheits-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de seguridad de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité securite de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+        "en": "PULSE is tracking this politics update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Politik-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de politica de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité politique de Al Jazeera. Ouvrez la source originale pour le contexte complet."
       },
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss"
         }
       ],
-      "impact": 85
+      "impact": 81
     },
     {
       "id": "nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed--7e6b82e7",
@@ -109,7 +109,30 @@
           "url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers"
         }
       ],
-      "impact": 83
+      "impact": 80
+    },
+    {
+      "id": "first-lady-melania-trump-calls-anti-trump-republican-s-epstein-allegat-633d774f",
+      "region": "World",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "published_at": "2026-12-19T20:38:17.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
+      "image_alt": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "translations": {
+        "en": "PULSE is tracking this world update from BBC News. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von BBC News. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de BBC News. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de BBC News. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "impact": 78
     },
     {
       "id": "sudan-war-still-world-apos-s-largest-humanitarian-crisis-f40dba42",
@@ -132,7 +155,7 @@
           "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-top-1022-rdf"
         }
       ],
-      "impact": 81
+      "impact": 78
     },
     {
       "id": "ukraine-says-it-has-identified-suspect-in-kyiv-car-bomb-that-killed-se-09987842",
@@ -155,17 +178,17 @@
           "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "impact": 81
+      "impact": 78
     },
     {
-      "id": "gas-station-explosion-injures-several-and-destroys-cars-in-nigeria-b117f0a8",
-      "region": "Africa",
+      "id": "arsenal-vs-manchester-united-premier-league-teams-prediction-lineups-abcfbfc4",
+      "region": "World",
       "topic": "World",
-      "urgency": "Breaking",
-      "headline": "Gas station explosion injures several and destroys cars in Nigeria",
-      "published_at": "2026-12-19T17:22:24.000Z",
+      "urgency": "Live",
+      "headline": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
+      "published_at": "2026-12-19T22:11:36.000Z",
       "image": "",
-      "image_alt": "Gas station explosion injures several and destroys cars in Nigeria",
+      "image_alt": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
       "translations": {
         "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
         "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
@@ -175,10 +198,56 @@
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss"
+          "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss"
         }
       ],
-      "impact": 80
+      "impact": 77
+    },
+    {
+      "id": "netanyahu-vows-to-fight-new-israeli-government-everywhere-c6934ae7",
+      "region": "Europe",
+      "topic": "Politics",
+      "urgency": "Live",
+      "headline": "Netanyahu vows to fight new Israeli government 'everywhere'",
+      "published_at": "2026-12-19T22:06:01.000Z",
+      "image": "https://img.lemde.fr/2026/12/19/416/0/4983/2491/644/322/60/0/cbc0336_ftp-1-1yusr5clcoxn-2026-12-19t213320z-356206789-rc27bpavxy5q-rtrmadp-3-israel-protests.JPG",
+      "image_alt": "Netanyahu vows to fight new Israeli government 'everywhere'",
+      "translations": {
+        "en": "PULSE is tracking this politics update from Le Monde. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Politik-Update von Le Monde. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de politica de Le Monde. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité politique de Le Monde. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/19/netanyahu-vows-to-fight-new-israeli-government-everywhere_6808507_4.html"
+        }
+      ],
+      "impact": 77
+    },
+    {
+      "id": "top-democrat-outraged-by-us-plan-to-ship-6bn-in-arms-to-israel-bf895e4f",
+      "region": "Middle East",
+      "topic": "Politics",
+      "urgency": "Update",
+      "headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "published_at": "2026-12-19T19:12:38.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
+      "image_alt": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "translations": {
+        "en": "PULSE is tracking this politics update from BBC News. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Politik-Update von BBC News. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de politica de BBC News. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité politique de BBC News. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "impact": 77
     },
     {
       "id": "exiled-russian-dissident-oleg-orlov-although-i-oppose-putin-as-a-russi-da588b08",
@@ -201,30 +270,53 @@
           "url": "https://www.lemonde.fr/en/international/article/2026/12/19/exiled-russian-dissident-oleg-orlov-although-i-oppose-putin-as-a-russian-citizen-i-bear-my-share-of-responsibility-for-the-atrocious-war-against-ukraine_6808408_4.html"
         }
       ],
-      "impact": 80
+      "impact": 77
     },
     {
-      "id": "anglo-american-copper-mine-in-chile-ordered-to-suspend-operations-afte-e38d6272",
+      "id": "bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protes-edd9c559",
       "region": "World",
       "topic": "World",
       "urgency": "Live",
-      "headline": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "published_at": "2026-12-19T19:07:20.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
-      "image_alt": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "headline": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+      "published_at": "2026-12-19T22:00:39.000Z",
+      "image": "",
+      "image_alt": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
       "translations": {
-        "en": "PULSE is tracking this world update from BBC News. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von BBC News. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de BBC News. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de BBC News. Ouvrez la source originale pour le contexte complet."
+        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
       },
       "sources": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss"
         }
       ],
-      "impact": 79
+      "impact": 76
+    },
+    {
+      "id": "netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-bbe69c2f",
+      "region": "Europe",
+      "topic": "Politics",
+      "urgency": "Live",
+      "headline": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+      "published_at": "2026-12-19T20:17:34.000Z",
+      "image": "https://s.france24.com/media/display/ab356808-fbf1-11f1-8fe5-93f4f5b28d02/w:1024/p:16x9/AFP-20261219-E32D8HM-v1-HighRes-IsraelPoliticsProtest.jpg",
+      "image_alt": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+      "translations": {
+        "en": "PULSE is tracking this politics update from France 24. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Politik-Update von France 24. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de politica de France 24. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité politique de France 24. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere"
+        }
+      ],
+      "impact": 76
     },
     {
       "id": "at-least-12-dead-in-ecuador-after-catastrophic-rains-fuelled-by-el-ni--1cb18d0a",
@@ -247,7 +339,76 @@
           "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
         }
       ],
-      "impact": 79
+      "impact": 76
+    },
+    {
+      "id": "cuba-s-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-r-1dc4d457",
+      "region": "Americas",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+      "published_at": "2026-12-19T20:56:48.000Z",
+      "image": "",
+      "image_alt": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+      "translations": {
+        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss"
+        }
+      ],
+      "impact": 75
+    },
+    {
+      "id": "israel-imposes-sweeping-movement-restrictions-across-west-bank-f3cd52df",
+      "region": "Middle East",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Israel imposes sweeping movement restrictions across West Bank",
+      "published_at": "2026-12-19T20:52:16.000Z",
+      "image": "",
+      "image_alt": "Israel imposes sweeping movement restrictions across West Bank",
+      "translations": {
+        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss"
+        }
+      ],
+      "impact": 75
+    },
+    {
+      "id": "spain-s-rail-operator-hit-by-cyberattack-compromising-personal-data-3df84371",
+      "region": "Europe",
+      "topic": "Technology",
+      "urgency": "Live",
+      "headline": "Spain’s rail operator hit by cyberattack, compromising personal data",
+      "published_at": "2026-12-19T20:24:59.000Z",
+      "image": "",
+      "image_alt": "Spain’s rail operator hit by cyberattack, compromising personal data",
+      "translations": {
+        "en": "PULSE is tracking this technology update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Technologie-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de tecnologia de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité technologie de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss"
+        }
+      ],
+      "impact": 75
     },
     {
       "id": "u-s-is-said-to-blame-russian-spies-for-deadly-serbian-factory-explosio-642429d1",
@@ -255,7 +416,7 @@
       "topic": "World",
       "urgency": "Live",
       "headline": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-      "published_at": "2026-12-19T19:27:45.000Z",
+      "published_at": "2026-12-19T20:04:12.000Z",
       "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
       "image_alt": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
       "translations": {
@@ -270,17 +431,132 @@
           "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
         }
       ],
-      "impact": 78
+      "impact": 75
     },
     {
-      "id": "romania-accuses-russia-of-attacking-three-cargo-ships-in-nato-country--19d5fb45",
+      "id": "bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina-279db165",
+      "region": "Europe",
+      "topic": "World",
+      "urgency": "Breaking",
+      "headline": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
+      "published_at": "2026-12-19T18:57:00.000Z",
+      "image": "",
+      "image_alt": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
+      "translations": {
+        "en": "PULSE is tracking this world update from Deutsche Welle. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Deutsche Welle. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Deutsche Welle. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Deutsche Welle. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-top-1022-rdf"
+        }
+      ],
+      "impact": 75
+    },
+    {
+      "id": "houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations-3946919c",
+      "region": "Middle East",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+      "published_at": "2026-12-19T20:02:06.000Z",
+      "image": "",
+      "image_alt": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+      "translations": {
+        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss"
+        }
+      ],
+      "impact": 74
+    },
+    {
+      "id": "cuba-leader-vows-hell-on-earth-if-attacked-after-trump-comments-64209937",
       "region": "Europe",
       "topic": "World",
       "urgency": "Live",
-      "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "published_at": "2026-12-19T17:22:40.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
-      "image_alt": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "headline": "Cuba leader vows 'hell on Earth' if attacked, after Trump comments",
+      "published_at": "2026-12-19T21:23:12.000Z",
+      "image": "https://img.lemde.fr/2026/04/16/283/0/6500/3250/644/322/60/0/eb35270_ftp-1-5aj9qoyo2dsn-2026-04-16t171449z-1337347546-rc2aqkahs8ey-rtrmadp-3-cuba-anniversary.JPG",
+      "image_alt": "Cuba leader vows 'hell on Earth' if attacked, after Trump comments",
+      "translations": {
+        "en": "PULSE is tracking this world update from Le Monde. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Le Monde. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Le Monde. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Le Monde. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/19/cuba-leader-vows-hell-on-earth-if-attacked-after-trump-comments_6808474_4.html"
+        }
+      ],
+      "impact": 72
+    },
+    {
+      "id": "nigeria-faces-widespread-electricity-outage-6dbb46a5",
+      "region": "Africa",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Nigeria faces widespread electricity outage",
+      "published_at": "2026-12-19T21:17:44.000Z",
+      "image": "https://s.france24.com/media/display/28697022-fb2e-11f1-bff2-c96e65c7c051/w:1024/p:16x9/DL00006196-VOD-00023691-01.jpg",
+      "image_alt": "Nigeria faces widespread electricity outage",
+      "translations": {
+        "en": "PULSE is tracking this world update from France 24. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von France 24. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de France 24. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de France 24. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage"
+        }
+      ],
+      "impact": 72
+    },
+    {
+      "id": "christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle-945a5527",
+      "region": "Europe",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+      "published_at": "2026-12-19T20:47:00.000Z",
+      "image": "",
+      "image_alt": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+      "translations": {
+        "en": "PULSE is tracking this world update from Deutsche Welle. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Deutsche Welle. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Deutsche Welle. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Deutsche Welle. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-top-1022-rdf"
+        }
+      ],
+      "impact": 72
+    },
+    {
+      "id": "anglo-american-copper-mine-in-chile-ordered-to-suspend-operations-afte-e38d6272",
+      "region": "World",
+      "topic": "World",
+      "urgency": "Update",
+      "headline": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "published_at": "2026-12-19T19:07:20.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
+      "image_alt": "Anglo American copper mine in Chile ordered to suspend operations after spill",
       "translations": {
         "en": "PULSE is tracking this world update from BBC News. Open the original source for the full reporting and context.",
         "de": "PULSE verfolgt dieses Welt-Update von BBC News. Die vollständige Berichterstattung steht bei der Originalquelle.",
@@ -290,283 +566,7 @@
       "sources": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "impact": 78
-    },
-    {
-      "id": "why-nigeria-s-battleground-state-is-split-ahead-of-january-elections-3a0d0936",
-      "region": "Africa",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "Why Nigeria’s battleground state is split ahead of January elections",
-      "published_at": "2026-12-19T19:33:09.000Z",
-      "image": "",
-      "image_alt": "Why Nigeria’s battleground state is split ahead of January elections",
-      "translations": {
-        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss"
-        }
-      ],
-      "impact": 77
-    },
-    {
-      "id": "jerusalem-s-latin-patriarch-visits-gaza-city-27b77d25",
-      "region": "Middle East",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "Jerusalem’s Latin Patriarch visits Gaza City",
-      "published_at": "2026-12-19T19:28:57.000Z",
-      "image": "",
-      "image_alt": "Jerusalem’s Latin Patriarch visits Gaza City",
-      "translations": {
-        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss"
-        }
-      ],
-      "impact": 77
-    },
-    {
-      "id": "poland-says-russia-paid-teenagers-to-deface-monuments-with-incendiary--30f7927c",
-      "region": "Europe",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
-      "published_at": "2026-12-19T18:17:53.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20poland-sabotage-promo-qpcv/20poland-sabotage-promo-qpcv-mediumSquareAt3X.jpg",
-      "image_alt": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
-      "translations": {
-        "en": "PULSE is tracking this world update from The New York Times. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von The New York Times. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de The New York Times. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de The New York Times. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html"
-        }
-      ],
-      "impact": 76
-    },
-    {
-      "id": "china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controvers-4e855f31",
-      "region": "Asia-Pacific",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-      "published_at": "2026-12-19T18:04:30.000Z",
-      "image": "",
-      "image_alt": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-      "translations": {
-        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss"
-        }
-      ],
-      "impact": 76
-    },
-    {
-      "id": "ukrainian-journalists-risk-conscription-as-tensions-with-government-mo-864d2493",
-      "region": "Europe",
-      "topic": "Politics",
-      "urgency": "Live",
-      "headline": "Ukrainian journalists risk conscription as tensions with government mount",
-      "published_at": "2026-12-19T16:41:31.000Z",
-      "image": "https://s.france24.com/media/display/1a9126de-fbc9-11f1-92b1-dda51d11c6f2/w:1024/p:16x9/capture-653ca16a.jpg",
-      "image_alt": "Ukrainian journalists risk conscription as tensions with government mount",
-      "translations": {
-        "en": "PULSE is tracking this politics update from France 24. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Politik-Update von France 24. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de politica de France 24. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité politique de France 24. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "France 24",
-          "url": "https://www.france24.com/en/tv-shows/spotlight/20261219-ukrainian-journalists-risk-conscription-as-tensions-with-government-mount"
-        }
-      ],
-      "impact": 76
-    },
-    {
-      "id": "as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-u-348eeb8d",
-      "region": "Americas",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "As the US slashes food aid, charities in its capital struggle to keep up",
-      "published_at": "2026-12-19T17:52:54.000Z",
-      "image": "",
-      "image_alt": "As the US slashes food aid, charities in its capital struggle to keep up",
-      "translations": {
-        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss"
-        }
-      ],
-      "impact": 75
-    },
-    {
-      "id": "saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations-82eec8b8",
-      "region": "Middle East",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-      "published_at": "2026-12-19T17:19:35.000Z",
-      "image": "",
-      "image_alt": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-      "translations": {
-        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss"
-        }
-      ],
-      "impact": 75
-    },
-    {
-      "id": "palestinian-prisoners-protest-israel-s-death-penalty-law-outside-embas-2e606501",
-      "region": "Middle East",
-      "topic": "Society",
-      "urgency": "Live",
-      "headline": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
-      "published_at": "2026-12-19T16:46:55.000Z",
-      "image": "",
-      "image_alt": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
-      "translations": {
-        "en": "PULSE is tracking this society update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Gesellschafts-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de sociedad de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité societe de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss"
-        }
-      ],
-      "impact": 74
-    },
-    {
-      "id": "france-hundreds-arrested-in-cost-of-living-protests-before-christmas-9f997593",
-      "region": "Europe",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "France: Hundreds arrested in cost-of-living protests before Christmas",
-      "published_at": "2026-12-19T18:44:00.000Z",
-      "image": "",
-      "image_alt": "France: Hundreds arrested in cost-of-living protests before Christmas",
-      "translations": {
-        "en": "PULSE is tracking this world update from Deutsche Welle. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Deutsche Welle. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Deutsche Welle. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Deutsche Welle. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-top-1022-rdf"
-        }
-      ],
-      "impact": 73
-    },
-    {
-      "id": "live-73-000-people-take-to-the-streets-across-france-amid-high-police--c37139b0",
-      "region": "Europe",
-      "topic": "Society",
-      "urgency": "Live",
-      "headline": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
-      "published_at": "2026-12-19T18:25:32.000Z",
-      "image": "",
-      "image_alt": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
-      "translations": {
-        "en": "PULSE is tracking this society update from France 24. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Gesellschafts-Update von France 24. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de sociedad de France 24. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité societe de France 24. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "France 24",
-          "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students"
-        }
-      ],
-      "impact": 72
-    },
-    {
-      "id": "doctors-police-urge-ban-on-new-year-apos-s-eve-fireworks-in-germany-1fa86a78",
-      "region": "Europe",
-      "topic": "Society",
-      "urgency": "Live",
-      "headline": "Doctors, police urge ban on New Year&apos;s Eve fireworks in Germany",
-      "published_at": "2026-12-19T16:54:00.000Z",
-      "image": "",
-      "image_alt": "Doctors, police urge ban on New Year&apos;s Eve fireworks in Germany",
-      "translations": {
-        "en": "PULSE is tracking this society update from Deutsche Welle. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Gesellschafts-Update von Deutsche Welle. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de sociedad de Deutsche Welle. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité societe de Deutsche Welle. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "url": "https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-top-1022-rdf"
-        }
-      ],
-      "impact": 71
-    },
-    {
-      "id": "romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks-65eaa939",
-      "region": "Europe",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "Romania says Russia is targeting ships in Black Sea drone attacks",
-      "published_at": "2026-12-19T16:48:00.000Z",
-      "image": "",
-      "image_alt": "Romania says Russia is targeting ships in Black Sea drone attacks",
-      "translations": {
-        "en": "PULSE is tracking this world update from Deutsche Welle. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Deutsche Welle. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Deutsche Welle. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Deutsche Welle. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-top-1022-rdf"
+          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "impact": 71
