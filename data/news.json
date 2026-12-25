@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:31:52.126Z",
+  "updated_at": "2026-12-25T07:19:42.425Z",
   "languages": [
     {
       "code": "en",
@@ -20,27 +20,50 @@
   ],
   "stories": [
     {
-      "id": "iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz-f089590f",
-      "region": "Middle East",
+      "id": "ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-in-24-79017db4",
+      "region": "Europe",
       "topic": "Security",
       "urgency": "Breaking",
-      "headline": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-      "published_at": "2026-12-25T00:00:00.000Z",
-      "image": "",
-      "image_alt": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+      "headline": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
+      "published_at": "2026-12-25T06:18:22.000Z",
+      "image": "https://s.france24.com/media/display/f651d376-0029-11f2-a151-93f4f5b28d02/w:1024/p:16x9/2026-12-25T000018Z-2109916966-RC2GEPAMHZD0-RTRMADP-3-UKRAINE-CRISIS-CEASEFIRE.jpg",
+      "image_alt": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
       "translations": {
-        "en": "PULSE is tracking this security update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Sicherheits-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de seguridad de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité securite de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+        "en": "PULSE is tracking this security update from France 24. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Sicherheits-Update von France 24. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de seguridad de France 24. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité securite de France 24. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce"
+        }
+      ],
+      "impact": 83
+    },
+    {
+      "id": "iraq-s-prime-minister-says-army-to-be-deployed-across-country-b22756cb",
+      "region": "World",
+      "topic": "Politics",
+      "urgency": "Live",
+      "headline": "Iraq’s prime minister says army to be deployed across country",
+      "published_at": "2026-12-25T06:40:04.000Z",
+      "image": "",
+      "image_alt": "Iraq’s prime minister says army to be deployed across country",
+      "translations": {
+        "en": "PULSE is tracking this politics update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Politik-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de politica de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité politique de Al Jazeera. Ouvrez la source originale pour le contexte complet."
       },
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss"
         }
       ],
-      "impact": 87
+      "impact": 81
     },
     {
       "id": "we-re-on-constant-combat-alert-uneasy-christmas-near-ukraine-front-lin-ce86bfbe",
@@ -63,7 +86,53 @@
           "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "impact": 86
+      "impact": 80
+    },
+    {
+      "id": "pope-prays-for-peace-of-christmas-as-ukraine-and-russia-truce-holds-e83c1599",
+      "region": "Europe",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "published_at": "2026-12-25T05:56:40.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+      "image_alt": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "translations": {
+        "en": "PULSE is tracking this world update from BBC News. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von BBC News. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de BBC News. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de BBC News. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "impact": 79
+    },
+    {
+      "id": "inside-ukraine-s-tuzly-lagoons-national-park-where-nature-bears-the-sc-912f9246",
+      "region": "Europe",
+      "topic": "Security",
+      "urgency": "Breaking",
+      "headline": "Inside Ukraine's Tuzly Lagoons National Park, where nature bears the scars of war",
+      "published_at": "2026-12-25T02:04:44.000Z",
+      "image": "https://img.lemde.fr/2026/12/10/341/0/1500/750/644/322/60/0/25ee9e3_ftp-1-z74m4sylxtlu-455000-3548819.jpg",
+      "image_alt": "Inside Ukraine's Tuzly Lagoons National Park, where nature bears the scars of war",
+      "translations": {
+        "en": "PULSE is tracking this security update from Le Monde. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Sicherheits-Update von Le Monde. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de seguridad de Le Monde. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité securite de Le Monde. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/25/inside-ukraine-s-tuzly-lagoons-national-park-where-nature-bears-the-scars-of-war_6812401_4.html"
+        }
+      ],
+      "impact": 78
     },
     {
       "id": "demand-for-cash-jumps-in-canada-after-cyber-attack-warning-0906188a",
@@ -86,53 +155,168 @@
           "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "impact": 85
+      "impact": 78
     },
     {
-      "id": "in-call-with-macron-iranian-president-rejects-cyberattack-accusations-14ae1104",
-      "region": "Middle East",
-      "topic": "Politics",
-      "urgency": "Live",
-      "headline": "In call with Macron, Iranian president rejects cyberattack accusations",
-      "published_at": "2026-12-24T23:37:00.000Z",
-      "image": "",
-      "image_alt": "In call with Macron, Iranian president rejects cyberattack accusations",
-      "translations": {
-        "en": "PULSE is tracking this politics update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Politik-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de politica de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité politique de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
-        }
-      ],
-      "impact": 81
-    },
-    {
-      "id": "libya-s-eastern-commander-hands-military-command-to-son-in-succession--00e860ad",
+      "id": "richarlison-leaves-tottenham-to-join-trabzonspor-links-up-with-salah-33f25df0",
       "region": "World",
-      "topic": "Security",
+      "topic": "World",
       "urgency": "Live",
-      "headline": "Libya’s eastern commander hands military command to son in succession move",
-      "published_at": "2026-12-24T23:28:18.000Z",
+      "headline": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
+      "published_at": "2026-12-25T07:11:28.000Z",
       "image": "",
-      "image_alt": "Libya’s eastern commander hands military command to son in succession move",
+      "image_alt": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
       "translations": {
-        "en": "PULSE is tracking this security update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Sicherheits-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de seguridad de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité securite de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
       },
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss"
+          "url": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss"
         }
       ],
-      "impact": 81
+      "impact": 77
+    },
+    {
+      "id": "peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue-5d729b90",
+      "region": "World",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Peru landslide death toll climbs to 64 as rescue operations continue",
+      "published_at": "2026-12-25T06:55:02.000Z",
+      "image": "",
+      "image_alt": "Peru landslide death toll climbs to 64 as rescue operations continue",
+      "translations": {
+        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss"
+        }
+      ],
+      "impact": 77
+    },
+    {
+      "id": "did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases-8170c9f8",
+      "region": "Middle East",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+      "published_at": "2026-12-25T06:47:54.000Z",
+      "image": "",
+      "image_alt": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+      "translations": {
+        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss"
+        }
+      ],
+      "impact": 77
+    },
+    {
+      "id": "cummins-hazelwood-return-for-australia-s-boxing-day-test-vs-new-zealan-3d9dc113",
+      "region": "Asia-Pacific",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
+      "published_at": "2026-12-25T06:37:03.000Z",
+      "image": "",
+      "image_alt": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
+      "translations": {
+        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss"
+        }
+      ],
+      "impact": 76
+    },
+    {
+      "id": "moment-building-collapses-in-egypt-s-assiut-governorate-95a53ba6",
+      "region": "World",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Moment building collapses in Egypt’s Assiut governorate",
+      "published_at": "2026-12-25T06:17:18.000Z",
+      "image": "",
+      "image_alt": "Moment building collapses in Egypt’s Assiut governorate",
+      "translations": {
+        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss"
+        }
+      ],
+      "impact": 76
+    },
+    {
+      "id": "jake-paul-suffers-knockout-loss-to-cedric-doumbe-on-christmas-eve-in-d-2272259d",
+      "region": "World",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+      "published_at": "2026-12-25T05:55:39.000Z",
+      "image": "",
+      "image_alt": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+      "translations": {
+        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss"
+        }
+      ],
+      "impact": 76
+    },
+    {
+      "id": "a-ukrainian-soldier-prays-for-peace-on-christmas-0c9da7e2",
+      "region": "World",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "A Ukrainian soldier prays for peace on Christmas",
+      "published_at": "2026-12-25T05:47:58.000Z",
+      "image": "",
+      "image_alt": "A Ukrainian soldier prays for peace on Christmas",
+      "translations": {
+        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss"
+        }
+      ],
+      "impact": 76
     },
     {
       "id": "war-in-ukraine-christmas-truce-holds-despite-violations-cb4192aa",
@@ -140,8 +324,8 @@
       "topic": "Security",
       "urgency": "Breaking",
       "headline": "War in Ukraine: Christmas truce holds despite violations",
-      "published_at": "2026-12-24T22:56:08.000Z",
-      "image": "https://img.lemde.fr/2026/12/24/375/0/4500/2250/644/322/60/0/90d0b7a_ftp-1-wru1lzprspry-2026-12-24t170948z-1379722203-rc2gepa7ec9e-rtrmadp-3-christmas-season-ukraine.JPG",
+      "published_at": "2026-12-24T22:56:05.000Z",
+      "image": "https://img.lemde.fr/2026/12/24/660/0/7926/3963/644/322/60/0/064c6e3_ftp-1-ecm9obv0pyqh-44615d900d2841f6bc45ce1ecf9b45d4-0-177c1c2f0f8b47aeb04399423b629ed3.jpg",
       "image_alt": "War in Ukraine: Christmas truce holds despite violations",
       "translations": {
         "en": "PULSE is tracking this security update from Le Monde. Open the original source for the full reporting and context.",
@@ -155,30 +339,30 @@
           "url": "https://www.lemonde.fr/en/international/article/2026/12/24/war-in-ukraine-christmas-truce-holds-despite-violations_6812302_4.html"
         }
       ],
-      "impact": 81
+      "impact": 75
     },
     {
-      "id": "christmas-eve-storm-bring-flight-chaos-and-flood-warnings-to-us-853ba80b",
-      "region": "Americas",
-      "topic": "Climate",
+      "id": "in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world--4da339e6",
+      "region": "Europe",
+      "topic": "World",
       "urgency": "Live",
-      "headline": "Christmas Eve storm bring flight chaos and flood warnings to US",
-      "published_at": "2026-12-24T23:14:29.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-      "image_alt": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "headline": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
+      "published_at": "2026-12-25T05:42:05.000Z",
+      "image": "https://s.france24.com/media/display/f92b4f64-fedf-11f1-a164-dda51d11c6f2/w:1024/p:16x9/AP26354171466003.jpg",
+      "image_alt": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
       "translations": {
-        "en": "PULSE is tracking this climate update from BBC News. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Klima-Update von BBC News. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de clima de BBC News. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité climat de BBC News. Ouvrez la source originale pour le contexte complet."
+        "en": "PULSE is tracking this world update from France 24. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von France 24. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de France 24. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de France 24. Ouvrez la source originale pour le contexte complet."
       },
       "sources": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+          "name": "France 24",
+          "url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas"
         }
       ],
-      "impact": 79
+      "impact": 72
     },
     {
       "id": "ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding-9076f19a",
@@ -201,7 +385,7 @@
           "url": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-top-1022-rdf"
         }
       ],
-      "impact": 79
+      "impact": 72
     },
     {
       "id": "belgium-s-king-uses-christmas-message-to-call-for-end-to-political-cri-09f9db99",
@@ -224,76 +408,122 @@
           "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "impact": 77
+      "impact": 71
     },
     {
-      "id": "how-trump-found-a-u-n-partner-for-his-deportation-campaign-67d76578",
-      "region": "World",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "How Trump Found a U.N. Partner for His Deportation Campaign",
-      "published_at": "2026-12-24T23:06:11.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-deportations-01-pvtj/00int-deportations-01-pvtj-mediumSquareAt3X.jpg",
-      "image_alt": "How Trump Found a U.N. Partner for His Deportation Campaign",
-      "translations": {
-        "en": "PULSE is tracking this world update from The New York Times. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von The New York Times. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de The New York Times. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de The New York Times. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html"
-        }
-      ],
-      "impact": 76
-    },
-    {
-      "id": "in-today-s-wars-prohibition-on-striking-civilians-targets-is-eroding-e2681e2a",
-      "region": "World",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
-      "published_at": "2026-12-24T22:27:55.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/00IRAN-DUALUSETARGETS-01-wgzj/00IRAN-DUALUSETARGETS-01-wgzj-mediumSquareAt3X.jpg",
-      "image_alt": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
-      "translations": {
-        "en": "PULSE is tracking this world update from The New York Times. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von The New York Times. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de The New York Times. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de The New York Times. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html"
-        }
-      ],
-      "impact": 76
-    },
-    {
-      "id": "ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire-13abaee8",
+      "id": "healthcare-workers-and-patients-fleeing-fighting-in-drc-s-south-kivu-ac3ab72e",
       "region": "Europe",
-      "topic": "Security",
-      "urgency": "Breaking",
-      "headline": "Ukraine: Is there any chance of an extension to the ceasefire?",
-      "published_at": "2026-12-24T17:01:11.000Z",
-      "image": "https://s.france24.com/media/display/b7b66290-ffba-11f1-902f-dda51d11c6f2/w:1024/p:16x9/EN-20261224-170058-170831-CS.jpg",
-      "image_alt": "Ukraine: Is there any chance of an extension to the ceasefire?",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Healthcare workers and patients fleeing fighting in DRC's South Kivu",
+      "published_at": "2026-12-25T04:34:02.000Z",
+      "image": "https://img.lemde.fr/2026/12/02/337/0/5500/2750/644/322/60/0/eecd0ee_ftp-1-7inmjhlk9o51-2026-12-02t154319z-1425578384-rc2ozoa13gjn-rtrmadp-3-congo-security.JPG",
+      "image_alt": "Healthcare workers and patients fleeing fighting in DRC's South Kivu",
       "translations": {
-        "en": "PULSE is tracking this security update from France 24. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Sicherheits-Update von France 24. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de seguridad de France 24. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité securite de France 24. Ouvrez la source originale pour le contexte complet."
+        "en": "PULSE is tracking this world update from Le Monde. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Le Monde. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Le Monde. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Le Monde. Ouvrez la source originale pour le contexte complet."
       },
       "sources": [
         {
-          "name": "France 24",
-          "url": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire"
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/25/patients-fleeing-fighting-in-drc-s-south-kivu_6812501_4.html"
         }
       ],
-      "impact": 76
+      "impact": 70
+    },
+    {
+      "id": "being-a-correspondent-in-jerusalem-a-journalist-shouldn-t-feel-this-wa-07604e4c",
+      "region": "Europe",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Being a correspondent in Jerusalem: 'A journalist shouldn't feel this way'",
+      "published_at": "2026-12-25T04:30:06.000Z",
+      "image": "https://img.lemde.fr/2026/12/18/110/0/1500/750/644/322/60/0/9e3316a_ftp-1-pehlbn45o8dp-456482-3563176.jpg",
+      "image_alt": "Being a correspondent in Jerusalem: 'A journalist shouldn't feel this way'",
+      "translations": {
+        "en": "PULSE is tracking this world update from Le Monde. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Le Monde. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Le Monde. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Le Monde. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/en/m-le-mag/article/2026/12/25/being-a-correspondent-in-jerusalem-a-journalist-shouldn-t-feel-this-way_6812500_117.html"
+        }
+      ],
+      "impact": 70
+    },
+    {
+      "id": "ucrania-vive-su-a-o-m-s-sangriento-desde-2022-pese-a-la-tregua-navide--527a752a",
+      "region": "Europe",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Ucrania vive su año más sangriento desde 2022 pese a la tregua navideña",
+      "published_at": "2026-12-25T04:30:01.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/HIDO3UOUZBIDBL6HXGFGKP4BRU.jpg?auth=18aa2e796e1a68ef041406f30032fd4059758af4390188689644566bf45ae94c",
+      "image_alt": "Ucrania vive su año más sangriento desde 2022 pese a la tregua navideña",
+      "translations": {
+        "en": "PULSE is tracking this world update from El Pais. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von El Pais. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de El Pais. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de El Pais. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "El Pais",
+          "url": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html"
+        }
+      ],
+      "impact": 69
+    },
+    {
+      "id": "maia-sandu-presidenta-de-moldavia-rusia-continuar-siendo-una-fuente-de-66272db8",
+      "region": "Europe",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Maia Sandu, presidenta de Moldavia: “Rusia continuará siendo una fuente de inestabilidad durante muchos años”",
+      "published_at": "2026-12-25T04:30:01.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/5A7AEKLZRZBMDNHWJTGLUKCJGM.jpg?auth=a396939d1bd025dfd0a33e1ffa3eed7cadfc859a922d21847f0a2bf0d2aef9e7",
+      "image_alt": "Maia Sandu, presidenta de Moldavia: “Rusia continuará siendo una fuente de inestabilidad durante muchos años”",
+      "translations": {
+        "en": "PULSE is tracking this world update from El Pais. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von El Pais. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de El Pais. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de El Pais. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "El Pais",
+          "url": "https://elpais.com/internacional/2026-12-25/maia-sandu-presidenta-de-moldavia-rusia-continuara-siendo-una-fuente-de-inestabilidad-durante-muchos-anos.html"
+        }
+      ],
+      "impact": 69
+    },
+    {
+      "id": "christmas-eve-storms-bring-flight-chaos-and-flood-warnings-to-us-853ba80b",
+      "region": "Americas",
+      "topic": "Climate",
+      "urgency": "Update",
+      "headline": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "published_at": "2026-12-25T01:21:15.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+      "image_alt": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "translations": {
+        "en": "PULSE is tracking this climate update from BBC News. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Klima-Update von BBC News. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de clima de BBC News. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité climat de BBC News. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "impact": 69
     },
     {
       "id": "at-least-19-people-killed-in-suicide-bombing-at-pakistan-funeral-931b582c",
@@ -316,260 +546,30 @@
           "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "impact": 76
-    },
-    {
-      "id": "what-s-behind-the-1-trillion-us-holiday-shopping-spree-df322f4e",
-      "region": "Americas",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "What’s behind the $1 trillion US holiday shopping spree?",
-      "published_at": "2026-12-24T22:08:21.000Z",
-      "image": "",
-      "image_alt": "What’s behind the $1 trillion US holiday shopping spree?",
-      "translations": {
-        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss"
-        }
-      ],
-      "impact": 75
-    },
-    {
-      "id": "trump-says-he-ll-decide-within-weeks-on-possible-cuba-military-operati-70796d52",
-      "region": "Europe",
-      "topic": "Security",
-      "urgency": "Live",
-      "headline": "Trump says he'll decide within weeks on possible Cuba military operations",
-      "published_at": "2026-12-24T21:48:29.000Z",
-      "image": "https://img.lemde.fr/2026/12/23/487/0/5848/2924/644/322/60/0/0024fb1_ftp-1-qvo36h3mchif-2026-12-23t213209z-704682776-rc2xdpa9ns05-rtrmadp-3-usa-trump.JPG",
-      "image_alt": "Trump says he'll decide within weeks on possible Cuba military operations",
-      "translations": {
-        "en": "PULSE is tracking this security update from Le Monde. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Sicherheits-Update von Le Monde. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de seguridad de Le Monde. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité securite de Le Monde. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/24/trump-says-he-ll-decide-within-weeks-on-possible-cuba-military-operations_6812236_4.html"
-        }
-      ],
-      "impact": 75
-    },
-    {
-      "id": "trump-says-weighing-whether-cuba-military-action-necessary-67eadb80",
-      "region": "Europe",
-      "topic": "Security",
-      "urgency": "Update",
-      "headline": "Trump says weighing whether Cuba military action necessary",
-      "published_at": "2026-12-24T21:29:40.000Z",
-      "image": "https://s.france24.com/media/display/20284246-ffe1-11f1-bbfa-c96e65c7c051/w:1024/p:16x9/4777a649ac562c5f21689abc9acbb9bc27ecd228.jpg",
-      "image_alt": "Trump says weighing whether Cuba military action necessary",
-      "translations": {
-        "en": "PULSE is tracking this security update from France 24. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Sicherheits-Update von France 24. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de seguridad de France 24. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité securite de France 24. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "France 24",
-          "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary"
-        }
-      ],
-      "impact": 71
-    },
-    {
-      "id": "christmas-eve-spacewalk-disrupted-by-finicky-connector-on-internationa-7051d7c7",
-      "region": "World",
-      "topic": "World",
-      "urgency": "Update",
-      "headline": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "published_at": "2026-12-24T20:54:43.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
-      "image_alt": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "translations": {
-        "en": "PULSE is tracking this world update from BBC News. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von BBC News. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de BBC News. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de BBC News. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "impact": 71
-    },
-    {
-      "id": "the-un-s-blue-helmets-who-risks-their-lives-to-keep-the-peace-8550b9a1",
-      "region": "World",
-      "topic": "World",
-      "urgency": "Update",
-      "headline": "The UN’s blue helmets: Who risks their lives to keep the peace?",
-      "published_at": "2026-12-24T21:29:16.000Z",
-      "image": "",
-      "image_alt": "The UN’s blue helmets: Who risks their lives to keep the peace?",
-      "translations": {
-        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss"
-        }
-      ],
       "impact": 69
     },
     {
-      "id": "jerusalem-daily-palestinians-mark-a-muted-christmas-eve-dd586207",
-      "region": "World",
-      "topic": "World",
-      "urgency": "Update",
-      "headline": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-      "published_at": "2026-12-24T20:30:39.000Z",
-      "image": "",
-      "image_alt": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-      "translations": {
-        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss"
-        }
-      ],
-      "impact": 68
-    },
-    {
-      "id": "raging-storm-leaves-more-than-250-000-us-homes-powerless-before-christ-8a719469",
-      "region": "Americas",
-      "topic": "Climate",
-      "urgency": "Update",
-      "headline": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-      "published_at": "2026-12-24T20:24:59.000Z",
-      "image": "",
-      "image_alt": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-      "translations": {
-        "en": "PULSE is tracking this climate update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Klima-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de clima de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité climat de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss"
-        }
-      ],
-      "impact": 68
-    },
-    {
-      "id": "could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine-0d284856",
+      "id": "libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict-2fb5dc3f",
       "region": "Europe",
-      "topic": "World",
+      "topic": "Security",
       "urgency": "Update",
-      "headline": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-      "published_at": "2026-12-24T20:19:29.000Z",
+      "headline": "Libya reopens Tripoli airport after 12-year closure due to conflict",
+      "published_at": "2026-12-25T00:37:00.000Z",
       "image": "",
-      "image_alt": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+      "image_alt": "Libya reopens Tripoli airport after 12-year closure due to conflict",
       "translations": {
-        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+        "en": "PULSE is tracking this security update from Deutsche Welle. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Sicherheits-Update von Deutsche Welle. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de seguridad de Deutsche Welle. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité securite de Deutsche Welle. Ouvrez la source originale pour le contexte complet."
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss"
+          "name": "Deutsche Welle",
+          "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-top-1022-rdf"
         }
       ],
       "impact": 68
-    },
-    {
-      "id": "zelensky-and-putin-say-truce-largely-holding-as-ukraine-and-allies-cal-66ac60b6",
-      "region": "Europe",
-      "topic": "World",
-      "urgency": "Update",
-      "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "published_at": "2026-12-24T17:14:35.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
-      "image_alt": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "translations": {
-        "en": "PULSE is tracking this world update from BBC News. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von BBC News. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de BBC News. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de BBC News. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "impact": 68
-    },
-    {
-      "id": "sale-of-meta-smart-glasses-banned-in-netherlands-d9150919",
-      "region": "World",
-      "topic": "World",
-      "urgency": "Update",
-      "headline": "Sale of Meta smart glasses banned in Netherlands",
-      "published_at": "2026-12-24T16:40:54.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-      "image_alt": "Sale of Meta smart glasses banned in Netherlands",
-      "translations": {
-        "en": "PULSE is tracking this world update from BBC News. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von BBC News. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de BBC News. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de BBC News. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "impact": 67
-    },
-    {
-      "id": "christmas-truce-in-ukraine-mostly-holds-so-far-ab229f3a",
-      "region": "Europe",
-      "topic": "World",
-      "urgency": "Update",
-      "headline": "Christmas Truce in Ukraine Mostly Holds, So Far",
-      "published_at": "2026-12-24T18:10:23.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/world/24int-ukraine-front-vid-cover/24int-ukraine-front-vid-cover-mediumSquareAt3X.jpg",
-      "image_alt": "Christmas Truce in Ukraine Mostly Holds, So Far",
-      "translations": {
-        "en": "PULSE is tracking this world update from The New York Times. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von The New York Times. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de The New York Times. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de The New York Times. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
-        }
-      ],
-      "impact": 66
     }
   ]
 }
