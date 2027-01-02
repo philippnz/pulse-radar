@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:56:09.052Z",
+  "updated_at": "2027-01-02T04:52:54.051Z",
   "languages": [
     {
       "code": "en",
@@ -20,14 +20,14 @@
   ],
   "stories": [
     {
-      "id": "missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends-f2224ab3",
-      "region": "Europe",
+      "id": "us-and-israel-attack-iran-again-what-we-know-so-far-802fda94",
+      "region": "Middle East",
       "topic": "Security",
       "urgency": "Breaking",
-      "headline": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-      "published_at": "2027-01-01T23:37:25.000Z",
+      "headline": "US and Israel attack Iran again: What we know so far",
+      "published_at": "2027-01-02T04:35:53.000Z",
       "image": "",
-      "image_alt": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "image_alt": "US and Israel attack Iran again: What we know so far",
       "translations": {
         "en": "PULSE is tracking this security update from Al Jazeera. Open the original source for the full reporting and context.",
         "de": "PULSE verfolgt dieses Sicherheits-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
@@ -37,10 +37,33 @@
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss"
         }
       ],
       "impact": 87
+    },
+    {
+      "id": "eyewitness-captures-moment-us-israel-strike-hits-iran-2f426653",
+      "region": "Middle East",
+      "topic": "Security",
+      "urgency": "Breaking",
+      "headline": "Eyewitness captures moment US-Israel strike hits Iran",
+      "published_at": "2027-01-02T04:03:12.000Z",
+      "image": "",
+      "image_alt": "Eyewitness captures moment US-Israel strike hits Iran",
+      "translations": {
+        "en": "PULSE is tracking this security update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Sicherheits-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de seguridad de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité securite de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss"
+        }
+      ],
+      "impact": 86
     },
     {
       "id": "carney-weighs-pushing-back-as-trump-escalates-trade-war-with-canada-26ac3264",
@@ -48,7 +71,7 @@
       "topic": "Security",
       "urgency": "Breaking",
       "headline": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
-      "published_at": "2027-01-01T21:28:26.000Z",
+      "published_at": "2027-01-01T21:28:27.000Z",
       "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01int-canada-carney-tariffs-lvtk/01int-canada-carney-tariffs-lvtk-mediumSquareAt3X.jpg",
       "image_alt": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
       "translations": {
@@ -63,7 +86,7 @@
           "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
         }
       ],
-      "impact": 85
+      "impact": 80
     },
     {
       "id": "russia-ukraine-accuse-each-other-of-violations-as-fragile-new-year-cea-b0837269",
@@ -86,7 +109,7 @@
           "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends"
         }
       ],
-      "impact": 82
+      "impact": 77
     },
     {
       "id": "truck-explosion-in-new-york-city-injures-eight-people-56bedb17",
@@ -109,7 +132,30 @@
           "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "impact": 82
+      "impact": 77
+    },
+    {
+      "id": "us-israel-strikes-target-iran-s-supreme-leader-and-other-officials-rep-e4f9e28f",
+      "region": "Middle East",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "US-Israel strikes target Iran’s supreme leader and other officials: Reports",
+      "published_at": "2027-01-02T03:52:07.000Z",
+      "image": "",
+      "image_alt": "US-Israel strikes target Iran’s supreme leader and other officials: Reports",
+      "translations": {
+        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss"
+        }
+      ],
+      "impact": 76
     },
     {
       "id": "dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire-dfd11751",
@@ -132,132 +178,17 @@
           "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire"
         }
       ],
-      "impact": 81
+      "impact": 76
     },
     {
-      "id": "burnham-urged-alternative-to-iran-strikes-in-trump-call-no-10-says-c61786db",
-      "region": "Middle East",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-      "published_at": "2027-01-01T23:42:46.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
-      "image_alt": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-      "translations": {
-        "en": "PULSE is tracking this world update from BBC News. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von BBC News. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de BBC News. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de BBC News. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "impact": 80
-    },
-    {
-      "id": "french-police-investigate-new-year-explosion-that-injured-dozens-f8233e43",
-      "region": "World",
-      "topic": "Society",
-      "urgency": "Breaking",
-      "headline": "French police investigate new year explosion that injured dozens",
-      "published_at": "2027-01-01T21:27:54.000Z",
-      "image": "",
-      "image_alt": "French police investigate new year explosion that injured dozens",
-      "translations": {
-        "en": "PULSE is tracking this society update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Gesellschafts-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de sociedad de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité societe de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss"
-        }
-      ],
-      "impact": 80
-    },
-    {
-      "id": "us-israel-launch-strikes-on-iran-trump-and-israeli-military-say-e98d3b86",
-      "region": "Middle East",
-      "topic": "Security",
-      "urgency": "Live",
-      "headline": "US, Israel launch strikes on Iran, Trump and Israeli military say",
-      "published_at": "2027-01-01T22:46:00.000Z",
-      "image": "",
-      "image_alt": "US, Israel launch strikes on Iran, Trump and Israeli military say",
-      "translations": {
-        "en": "PULSE is tracking this security update from Deutsche Welle. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Sicherheits-Update von Deutsche Welle. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de seguridad de Deutsche Welle. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité securite de Deutsche Welle. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "url": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-top-1022-rdf"
-        }
-      ],
-      "impact": 78
-    },
-    {
-      "id": "israeli-attacks-kill-20-palestinians-in-gaza-medics-and-witnesses-say-b03f61a6",
-      "region": "Middle East",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-      "published_at": "2027-01-01T22:20:53.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-      "image_alt": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-      "translations": {
-        "en": "PULSE is tracking this world update from BBC News. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von BBC News. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de BBC News. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de BBC News. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "impact": 78
-    },
-    {
-      "id": "israeli-strikes-kill-18-people-in-gaza-health-officials-say-12d2b727",
-      "region": "Middle East",
-      "topic": "Health",
-      "urgency": "Live",
-      "headline": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
-      "published_at": "2027-01-01T23:38:05.000Z",
-      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
-      "image_alt": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
-      "translations": {
-        "en": "PULSE is tracking this health update from The New York Times. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Gesundheits-Update von The New York Times. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de salud de The New York Times. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité sante de The New York Times. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
-        }
-      ],
-      "impact": 77
-    },
-    {
-      "id": "celebration-and-fear-collide-on-cuba-s-revolutionary-anniversary-da899d9f",
+      "id": "explosions-rock-baghdad-s-green-zone-after-strikes-on-pmf-headquarters-ddc9c12f",
       "region": "World",
       "topic": "World",
       "urgency": "Live",
-      "headline": "Celebration and fear collide on Cuba’s revolutionary anniversary",
-      "published_at": "2027-01-01T23:32:57.000Z",
+      "headline": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+      "published_at": "2027-01-02T02:47:19.000Z",
       "image": "",
-      "image_alt": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+      "image_alt": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
       "translations": {
         "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
         "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
@@ -267,10 +198,102 @@
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss"
         }
       ],
-      "impact": 77
+      "impact": 75
+    },
+    {
+      "id": "brighton-vs-manchester-united-premier-league-teams-prediction-lineups-d05fb648",
+      "region": "World",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+      "published_at": "2027-01-02T02:43:38.000Z",
+      "image": "",
+      "image_alt": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+      "translations": {
+        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss"
+        }
+      ],
+      "impact": 75
+    },
+    {
+      "id": "france-reels-as-unprecedented-storm-eric-leaves-550-000-without-power-b624b4f4",
+      "region": "Europe",
+      "topic": "Climate",
+      "urgency": "Live",
+      "headline": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+      "published_at": "2027-01-02T02:06:00.000Z",
+      "image": "",
+      "image_alt": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+      "translations": {
+        "en": "PULSE is tracking this climate update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Klima-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de clima de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité climat de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss"
+        }
+      ],
+      "impact": 74
+    },
+    {
+      "id": "trump-lashes-out-with-madness-and-fire-in-iran-as-his-power-grows-weak-7ebcc502",
+      "region": "Middle East",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+      "published_at": "2027-01-02T02:24:40.000Z",
+      "image": "https://i.guim.co.uk/img/media/44c5414c59f6461d93b7f62747ff8a2580811ce9/633_0_6325_5060/master/6325.jpg?width=140&quality=85&auto=format&fit=max&s=66e899c8b9bd8fd2c5b68c7182e26d06",
+      "image_alt": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+      "translations": {
+        "en": "PULSE is tracking this world update from The Guardian. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von The Guardian. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de The Guardian. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de The Guardian. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis"
+        }
+      ],
+      "impact": 73
+    },
+    {
+      "id": "nanni-moretti-the-political-filmmaker-who-no-longer-wants-to-talk-poli-a7432969",
+      "region": "Europe",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "Nanni Moretti, the political filmmaker who no longer wants to talk politics",
+      "published_at": "2027-01-02T04:00:09.000Z",
+      "image": "https://img.lemde.fr/2026/12/24/255/0/1200/600/644/322/60/0/68c3485_ftp-1-gzswq1fiks2n-457222-3568682.jpg",
+      "image_alt": "Nanni Moretti, the political filmmaker who no longer wants to talk politics",
+      "translations": {
+        "en": "PULSE is tracking this world update from Le Monde. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Le Monde. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Le Monde. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Le Monde. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/en/m-le-mag/article/2027/01/02/nanni-moretti-the-political-filmmaker-who-no-longer-wants-to-talk-politics_6816903_117.html"
+        }
+      ],
+      "impact": 72
     },
     {
       "id": "los-lobos-co-founder-louie-perez-dead-at-73-d60967f3",
@@ -293,30 +316,7 @@
           "url": "https://www.lemonde.fr/en/culture/article/2027/01/02/los-lobos-co-founder-louie-perez-dead-at-73_6816898_30.html"
         }
       ],
-      "impact": 77
-    },
-    {
-      "id": "as-conflicts-rage-globally-pope-leo-xiv-appeals-for-peace-7321ed85",
-      "region": "World",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
-      "published_at": "2027-01-01T22:47:27.000Z",
-      "image": "https://static01.nyt.com/images/2027/01/01/world/europe/01vid-pope-peace-day-cover-image/01vid-pope-peace-day-cover-image-mediumSquareAt3X.jpg",
-      "image_alt": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
-      "translations": {
-        "en": "PULSE is tracking this world update from The New York Times. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von The New York Times. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de The New York Times. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de The New York Times. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html"
-        }
-      ],
-      "impact": 77
+      "impact": 72
     },
     {
       "id": "russia-ukraine-accuse-each-other-of-ceasefire-violations-de438d86",
@@ -339,7 +339,7 @@
           "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations"
         }
       ],
-      "impact": 77
+      "impact": 72
     },
     {
       "id": "dr-congo-agrees-one-month-humanitarian-ceasefire-with-rebel-groups-04cdca03",
@@ -362,109 +362,132 @@
           "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
         }
       ],
-      "impact": 77
+      "impact": 72
     },
     {
-      "id": "blasts-heard-in-tehran-mashhad-and-other-iranian-cities-0e73b417",
-      "region": "Middle East",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "Blasts heard in Tehran, Mashhad and other Iranian cities",
-      "published_at": "2027-01-01T23:14:56.000Z",
-      "image": "",
-      "image_alt": "Blasts heard in Tehran, Mashhad and other Iranian cities",
-      "translations": {
-        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss"
-        }
-      ],
-      "impact": 76
-    },
-    {
-      "id": "uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026-1901c2b0",
+      "id": "father-frost-russia-s-santa-claus-tours-africa-for-the-first-time-45186522",
       "region": "Europe",
       "topic": "World",
       "urgency": "Live",
-      "headline": "UK migrant crossings fall to lowest level in six years in 2026",
-      "published_at": "2027-01-01T22:52:42.000Z",
-      "image": "",
-      "image_alt": "UK migrant crossings fall to lowest level in six years in 2026",
+      "headline": "'Father Frost,' Russia's Santa Claus, tours Africa for the first time",
+      "published_at": "2027-01-02T02:30:06.000Z",
+      "image": "https://img.lemde.fr/2026/12/22/645/0/7743/3871/644/322/60/0/64f33b5_ftp-1-74hezql0vh5s-207a560b5d304f05b47b241920d89ed5-1-051c8db51c1743f485a4658bb7fa11ed.jpg",
+      "image_alt": "'Father Frost,' Russia's Santa Claus, tours Africa for the first time",
       "translations": {
-        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss"
-        }
-      ],
-      "impact": 76
-    },
-    {
-      "id": "did-iran-supply-cuba-with-drones-what-we-know-about-us-claims-debe8cc4",
-      "region": "Middle East",
-      "topic": "World",
-      "urgency": "Live",
-      "headline": "Did Iran supply Cuba with drones? What we know about US claims",
-      "published_at": "2027-01-01T22:32:50.000Z",
-      "image": "",
-      "image_alt": "Did Iran supply Cuba with drones? What we know about US claims",
-      "translations": {
-        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss"
-        }
-      ],
-      "impact": 76
-    },
-    {
-      "id": "uk-withdraws-diplomatic-staff-from-iran-over-security-concerns-e857a59c",
-      "region": "Europe",
-      "topic": "Politics",
-      "urgency": "Live",
-      "headline": "UK withdraws diplomatic staff from Iran over security concerns",
-      "published_at": "2027-01-01T21:39:56.000Z",
-      "image": "https://img.lemde.fr/2026/12/09/397/0/5000/2500/644/322/60/0/2f53b6c_ftp-1-hf7yjmm4ypmc-2026-12-09t124355z-408194044-rc2b4pau9o0t-rtrmadp-3-britain-police-iran.JPG",
-      "image_alt": "UK withdraws diplomatic staff from Iran over security concerns",
-      "translations": {
-        "en": "PULSE is tracking this politics update from Le Monde. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Politik-Update von Le Monde. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de politica de Le Monde. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité politique de Le Monde. Ouvrez la source originale pour le contexte complet."
+        "en": "PULSE is tracking this world update from Le Monde. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Le Monde. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Le Monde. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Le Monde. Ouvrez la source originale pour le contexte complet."
       },
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/en/international/article/2027/01/01/uk-withdraws-diplomatic-staff-from-iran-over-security-concerns_6816896_4.html"
+          "url": "https://www.lemonde.fr/en/le-monde-africa/article/2027/01/02/father-frost-russia-s-santa-claus-tours-africa-for-the-first-time_6816902_124.html"
         }
       ],
-      "impact": 76
+      "impact": 71
     },
     {
-      "id": "several-injured-after-truck-explodes-in-new-york-812e4b17",
-      "region": "Americas",
+      "id": "us-and-israel-launch-strikes-on-iran-ccaa2b42",
+      "region": "Middle East",
       "topic": "World",
       "urgency": "Live",
-      "headline": "Several injured after truck explodes in New York",
-      "published_at": "2027-01-01T21:49:52.000Z",
+      "headline": "US and Israel launch strikes on Iran",
+      "published_at": "2027-01-02T02:29:23.000Z",
+      "image": "https://s.france24.com/media/display/7db2fb68-0653-11f2-a0ce-595a5dbdf734/w:1024/p:16x9/EN-20270102-030208-030409-CS.jpg",
+      "image_alt": "US and Israel launch strikes on Iran",
+      "translations": {
+        "en": "PULSE is tracking this world update from France 24. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von France 24. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de France 24. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de France 24. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran"
+        }
+      ],
+      "impact": 71
+    },
+    {
+      "id": "us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles-4f0cbd8d",
+      "region": "Middle East",
+      "topic": "World",
+      "urgency": "Live",
+      "headline": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+      "published_at": "2027-01-02T02:04:40.000Z",
+      "image": "https://s.france24.com/media/display/ccca6762-0645-11f2-83e7-b345180e84f4/w:1024/p:16x9/AP27002024196837.jpg",
+      "image_alt": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+      "translations": {
+        "en": "PULSE is tracking this world update from France 24. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von France 24. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de France 24. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de France 24. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
+        }
+      ],
+      "impact": 71
+    },
+    {
+      "id": "new-year-s-storm-batters-california-with-flash-floods-and-tornadoes-7b8ac530",
+      "region": "Europe",
+      "topic": "Climate",
+      "urgency": "Live",
+      "headline": "New Year's storm batters California with flash floods and tornadoes",
+      "published_at": "2027-01-02T02:07:31.000Z",
+      "image": "https://img.lemde.fr/2027/01/02/528/0/6333/3166/644/322/60/0/73b1b1f_ftp-1-gcnrp0mzm4wd-171db2fbc78342d3bb520977cb6b1553-0-7e2f5d39275c463ea119558307249f60.jpg",
+      "image_alt": "New Year's storm batters California with flash floods and tornadoes",
+      "translations": {
+        "en": "PULSE is tracking this climate update from Le Monde. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Klima-Update von Le Monde. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de clima de Le Monde. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité climat de Le Monde. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/en/environment/article/2027/01/02/new-year-s-storm-batters-california-with-flash-floods-and-tornadoes_6816901_114.html"
+        }
+      ],
+      "impact": 70
+    },
+    {
+      "id": "burnham-urged-alternative-to-iran-strikes-in-trump-call-no-10-says-c61786db",
+      "region": "Middle East",
+      "topic": "World",
+      "urgency": "Update",
+      "headline": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "published_at": "2027-01-01T23:42:46.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
+      "image_alt": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "translations": {
+        "en": "PULSE is tracking this world update from BBC News. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von BBC News. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de BBC News. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de BBC News. Ouvrez la source originale pour le contexte complet."
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "impact": 70
+    },
+    {
+      "id": "us-media-reports-israel-tried-to-assassinate-iran-s-supreme-leader-28e9294c",
+      "region": "Middle East",
+      "topic": "World",
+      "urgency": "Update",
+      "headline": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+      "published_at": "2027-01-02T01:30:16.000Z",
       "image": "",
-      "image_alt": "Several injured after truck explodes in New York",
+      "image_alt": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
       "translations": {
         "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
         "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
@@ -474,56 +497,56 @@
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss"
         }
       ],
-      "impact": 75
+      "impact": 69
     },
     {
-      "id": "new-year-storm-hits-california-30998ff8",
-      "region": "World",
-      "topic": "Climate",
-      "urgency": "Live",
-      "headline": "New year storm hits California",
-      "published_at": "2027-01-01T21:46:06.000Z",
+      "id": "iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes-b26c846d",
+      "region": "Middle East",
+      "topic": "World",
+      "urgency": "Update",
+      "headline": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+      "published_at": "2027-01-02T01:29:08.000Z",
       "image": "",
-      "image_alt": "New year storm hits California",
+      "image_alt": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
       "translations": {
-        "en": "PULSE is tracking this climate update from Al Jazeera. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Klima-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de clima de Al Jazeera. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité climat de Al Jazeera. Ouvrez la source originale pour le contexte complet."
+        "en": "PULSE is tracking this world update from Al Jazeera. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von Al Jazeera. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de Al Jazeera. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de Al Jazeera. Ouvrez la source originale pour le contexte complet."
       },
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss"
         }
       ],
-      "impact": 75
+      "impact": 69
     },
     {
-      "id": "trump-escalates-trade-war-with-canada-over-vehicle-tariffs-9244f34d",
-      "region": "Americas",
-      "topic": "Security",
-      "urgency": "Breaking",
-      "headline": "Trump escalates trade war with Canada over vehicle tariffs",
-      "published_at": "2027-01-01T15:07:29.000Z",
-      "image": "https://s.france24.com/media/display/1bae2468-05e7-11f2-8efc-59ec80bf33d0/w:1024/p:16x9/EN-20270101-140822-141001-CS.jpg",
-      "image_alt": "Trump escalates trade war with Canada over vehicle tariffs",
+      "id": "israeli-attacks-kill-20-palestinians-in-gaza-medics-and-witnesses-say-b03f61a6",
+      "region": "Middle East",
+      "topic": "World",
+      "urgency": "Update",
+      "headline": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "published_at": "2027-01-01T22:20:53.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+      "image_alt": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "translations": {
-        "en": "PULSE is tracking this security update from France 24. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Sicherheits-Update von France 24. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de seguridad de France 24. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité securite de France 24. Ouvrez la source originale pour le contexte complet."
+        "en": "PULSE is tracking this world update from BBC News. Open the original source for the full reporting and context.",
+        "de": "PULSE verfolgt dieses Welt-Update von BBC News. Die vollständige Berichterstattung steht bei der Originalquelle.",
+        "es": "PULSE sigue esta actualización de mundo de BBC News. Abre la fuente original para leer el contexto completo.",
+        "fr": "PULSE suit cette actualité monde de BBC News. Ouvrez la source originale pour le contexte complet."
       },
       "sources": [
         {
-          "name": "France 24",
-          "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "impact": 75
+      "impact": 69
     },
     {
       "id": "attacks-bring-war-home-to-saudi-arabia-s-capital-stirring-fear-and-res-304d7c45",
@@ -546,30 +569,7 @@
           "url": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html"
         }
       ],
-      "impact": 74
-    },
-    {
-      "id": "despite-u-s-strike-many-cubans-doubt-their-leaders-will-give-in-to-tru-52eb9bbd",
-      "region": "Americas",
-      "topic": "Security",
-      "urgency": "Breaking",
-      "headline": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
-      "published_at": "2027-01-01T10:02:06.000Z",
-      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cuba-mood-01-pqkb/01int-cuba-mood-01-pqkb-mediumSquareAt3X.jpg",
-      "image_alt": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
-      "translations": {
-        "en": "PULSE is tracking this security update from The New York Times. Open the original source for the full reporting and context.",
-        "de": "PULSE verfolgt dieses Sicherheits-Update von The New York Times. Die vollständige Berichterstattung steht bei der Originalquelle.",
-        "es": "PULSE sigue esta actualización de seguridad de The New York Times. Abre la fuente original para leer el contexto completo.",
-        "fr": "PULSE suit cette actualité securite de The New York Times. Ouvrez la source originale pour le contexte complet."
-      },
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html"
-        }
-      ],
-      "impact": 74
+      "impact": 69
     }
   ]
 }
